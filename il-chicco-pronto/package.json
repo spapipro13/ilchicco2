@@ -1,0 +1,13 @@
+{
+  "name": "il-chicco-file-unico",
+  "version": "1.0.0",
+  "description": "Sito Il Chicco in un solo file Node.js.",
+  "main": "il-chicco-unico.js",
+  "scripts": {
+    "start": "node il-chicco-unico.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
